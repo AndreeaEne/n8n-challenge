@@ -1,0 +1,10 @@
+# n8n local data (contains credentials and encryption key)
+.n8n/
+*.sqlite
+# Environment / secrets
+.env
+.env.*
+!.env.example
+# OS / editor
+.DS_Store
+node_modules/
